@@ -1,4 +1,4 @@
-# Welcome to Academic-Hammer Experiments Wiki
+# Welcome to Experiments Wiki
 ## Relation Extraction
 1. [End-to-End Relation Extraction using LSTMs on Sequences and Tree Structures](https://www.aclweb.org/anthology/P16-1105) [ACL 2016. Makoto Miwa, Mohit Bansal]  
    - Code: [LSTM-ER with TensorFlow](https://github.com/mkacan/entity-relation-extraction)  and [LSTM-ER with C++](https://github.com/tticoin/LSTM-ER)
