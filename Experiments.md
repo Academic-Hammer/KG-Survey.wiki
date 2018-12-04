@@ -16,6 +16,10 @@ Welcome to Experiments Wiki!
    - Code: [AtNRE](https://github.com/jxwuyi/AtNRE)
    - Dataset
    - Notes
+5. [Context-Aware Representations for Knowledge Base Relation Extraction](http://aclweb.org/anthology/D17-1188) [Daniil Sorokin and Iryna Gurevych]
+   - Code: [emnlp2017-relation-extraction](https://github.com/UKPLab/emnlp2017-relation-extraction)
+   - Dataset
+   - Notes
  
 
 
